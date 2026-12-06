@@ -1,5 +1,5 @@
 // https://school.programmers.co.kr/learn/courses/30/lessons/12927 Lv.3
-package December;
+package December.Dec03;
 
 import java.util.Comparator;
 import java.util.PriorityQueue;
