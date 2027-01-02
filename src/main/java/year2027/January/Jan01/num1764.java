@@ -1,5 +1,5 @@
 // https://acmicpc.net/problem/1764
-package year2027.Jan01;
+package year2027.January.Jan01;
 
 import java.util.ArrayList;
 import java.util.Comparator;

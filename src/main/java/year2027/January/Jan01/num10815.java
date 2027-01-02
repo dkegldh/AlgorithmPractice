@@ -1,5 +1,5 @@
 // https://acmicpc.net/problem/10815
-package year2027.Jan01;
+package year2027.January.Jan01;
 
 import java.util.*;
 
